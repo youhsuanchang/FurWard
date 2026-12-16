@@ -8,3 +8,11 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Project data & large model weights
+data/
+*.pkl
+*.onnx
+
+# Environment variables & secrets (API keys)
+.env
