@@ -16,3 +16,6 @@ data/
 
 # Environment variables & secrets (API keys)
 .env
+
+*.ipynb
+.DS_Store
